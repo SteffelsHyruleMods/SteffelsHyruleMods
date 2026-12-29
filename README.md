@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b4332,100:c9a227&height=220&section=header&text=SteffelsHyruleMods&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Breath%20of%20the%20Wild%20Mods%20%7C%20Tools%20%7C%20Guides&descAlignY=58&descSize=18" width="100%"/>
-
+<img src="./Screenshot%202026-12-29%20130505.png" width="100%"/>
 ### ⚔️ Welcome to Hyrule ⚔️
 
 **I'm Stefan, a modder from Bavaria, Germany.**
@@ -16,11 +15,19 @@ I create mods, tools and guides for The Legend of Zelda
 
 ---
 
-### 🛡️ What I do
-- 🎮 Zelda Mods & Modpacks
-- 🛠️ Tools & Tutorials for beginners
-- 📖 Guides in German & English
 
+### 🛡️ What I Do
+
+- 🎮 **Game Development** - Building my own games & prototypes
+- ⚔️ **Zelda Modding**  mods, modpacks & custom content, Randomizer
+- 🛠️ **Tools & Tutorials** - Beginner-friendly guides in German & English
+- 🌐 **Web Development** - HTML, CSS & JavaScript websites
+
+### 💻 Tech Stack
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ### 📌 Featured Project
 **[steffelshyrulemods.github.io](https://steffelshyrulemods.github.io/)** - My official website with all mods and downloads.
 
