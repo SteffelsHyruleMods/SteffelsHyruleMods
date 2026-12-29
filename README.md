@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="./Screenshot%202026-12-29%20130505.png" width="100%"/>
-### ⚔️ Welcome to Hyrule ⚔️
+ ⚔️ Welcome to Hyrule ⚔️
 
 **I'm Stefan, a modder from Bavaria, Germany.**
 I create mods, tools and guides for The Legend of Zelda
